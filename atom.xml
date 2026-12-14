@@ -9,7 +9,23 @@
   <link href="https://ouruiqiu.github.io/atom.xml" rel="self"/>
   <rights>All rights reserved 2026, Ou Ruiqiu</rights>
   <title>方塘散记</title>
-  <updated>2026-10-01T00:50:58.274Z</updated>
+  <updated>2026-12-14T08:28:24.215Z</updated>
+  <entry>
+    <author>
+      <name>Ou Ruiqiu</name>
+    </author>
+    <category term="教学" scheme="https://ouruiqiu.github.io/categories/%E6%95%99%E5%AD%A6/"/>
+    <category term="博弈论" scheme="https://ouruiqiu.github.io/categories/%E6%95%99%E5%AD%A6/%E5%8D%9A%E5%BC%88%E8%AE%BA/"/>
+    <content>
+      <![CDATA[<p>同一个 2×2 同时博弈的第二个版本：面向两人共用一台设备的场景，一人扮演乌龟、一人扮演兔子，各自身份唯一，共 10 个回合，开局各持 100 枚森林币。每回合由乌龟先选且随即遮蔽，兔子后选，双方都选定后同时公布行动与得失。</p><p>页面为单文件零依赖实现，全部数据只保存在本机浏览器，不上传任何服务器，可直接用于课堂分组或课后自练。</p><iframe id="gt4s-frame" src="/games/turtle-rabbit-s4-solo.html" title="龟兔赛跑（第四季）· 个人同时博弈互动" style="width:100%;border:0;min-height:900px;display:block" loading="lazy"></iframe><script>(function(){  var f = document.getElementById('gt4s-frame');  if(!f) return;  var rafId = 0;  function fit(){    try{      var d = f.contentDocument;      if(!d || !d.body) return;      var b = d.body;      var h = Math.ceil(Math.max(b.scrollHeight, b.getBoundingClientRect().height));      if(h > 0){        if(Math.abs(parseInt(f.style.height || 0, 10) - h) > 1) f.style.height = h + 'px';        if(f.style.minHeight) f.style.minHeight = '0'; // 高度已由内容决定，解除占位钳制      }    }catch(e){}  }  function pulse(){ // 覆盖切换页面等过渡动画期间的中间高度    var end = Date.now() + 600;    cancelAnimationFrame(rafId);    (function step(){ fit(); if(Date.now() < end) rafId = requestAnimationFrame(step); })();  }  function attach(){    fit(); pulse();    try{      var w = f.contentWindow, d = f.contentDocument;      if(!w || !d || !d.body) return;      if(w.ResizeObserver && !f._ro){ // 正文高度变化（切页、回合推进、结果展开）都会触发        f._ro = new w.ResizeObserver(fit);        f._ro.observe(d.body);      }      if(w.addEventListener && !f._bound){        f._bound = true;        w.addEventListener('orientationchange', fit);        d.addEventListener('transitionend', fit);        d.addEventListener('animationend', fit);        d.addEventListener('click', pulse, true);      }    }catch(e){}  }  f.addEventListener('load', function(){    f._ro = null; f._bound = false;    attach(); setTimeout(attach, 300); setTimeout(attach, 1000);  });  window.addEventListener('resize', fit);  window.addEventListener('orientationchange', fit);  if(f.contentDocument && f.contentDocument.readyState === 'complete') attach();})();</script>]]>
+    </content>
+    <id>https://ouruiqiu.github.io/2026/12/14/%E9%BE%9F%E5%85%94%E8%B5%9B%E8%B7%91%E7%AC%AC%E5%9B%9B%E5%AD%A3%E4%B8%AA%E4%BA%BA%E4%BA%92%E5%8A%A8%E7%89%88/</id>
+    <link href="https://ouruiqiu.github.io/2026/12/14/%E9%BE%9F%E5%85%94%E8%B5%9B%E8%B7%91%E7%AC%AC%E5%9B%9B%E5%AD%A3%E4%B8%AA%E4%BA%BA%E4%BA%92%E5%8A%A8%E7%89%88/"/>
+    <published>2026-12-14T08:30:00.000Z</published>
+    <summary>龟兔赛跑（第四季）· 个人同时博弈互动（单角色，2 人 10 回合）</summary>
+    <title>龟兔赛跑第四季（个人互动版）</title>
+    <updated>2026-12-14T08:28:24.215Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Ou Ruiqiu</name>
