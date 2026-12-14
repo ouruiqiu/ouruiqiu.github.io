@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <author>
+    <name>Ou Ruiqiu</name>
+  </author>
+  <generator uri="https://hexo.io/">Hexo</generator>
+  <id>https://ouruiqiu.github.io/</id>
+  <link href="https://ouruiqiu.github.io/" rel="alternate"/>
+  <link href="https://ouruiqiu.github.io/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, Ou Ruiqiu</rights>
+  <title>方塘散记</title>
+  <updated>2026-10-01T00:50:58.274Z</updated>
+  <entry>
+    <author>
+      <name>Ou Ruiqiu</name>
+    </author>
+    <category term="教学" scheme="https://ouruiqiu.github.io/categories/%E6%95%99%E5%AD%A6/"/>
+    <category term="博弈论" scheme="https://ouruiqiu.github.io/categories/%E6%95%99%E5%AD%A6/%E5%8D%9A%E5%BC%88%E8%AE%BA/"/>
+    <content>
+      <![CDATA[<iframe id="gt4-frame" src="/games/turtle-rabbit-s4.html" title="龟兔赛跑（第四季）· 同时博弈课堂互动系统" style="width:100%;border:0;min-height:900px;display:block" loading="lazy"></iframe><script>(function(){  var f = document.getElementById('gt4-frame');  if(!f) return;  var rafId = 0;  function fit(){    try{      var d = f.contentDocument;      if(!d || !d.body) return;      var b = d.body;      var h = Math.ceil(Math.max(b.scrollHeight, b.getBoundingClientRect().height));      if(h > 0){        if(Math.abs(parseInt(f.style.height || 0, 10) - h) > 1) f.style.height = h + 'px';        if(f.style.minHeight) f.style.minHeight = '0'; // 高度已由内容决定，解除占位钳制      }    }catch(e){}  }  function pulse(){ // 覆盖切换页面等过渡动画期间的中间高度    var end = Date.now() + 600;    cancelAnimationFrame(rafId);    (function step(){ fit(); if(Date.now() < end) rafId = requestAnimationFrame(step); })();  }  function attach(){    fit(); pulse();    try{      var w = f.contentWindow, d = f.contentDocument;      if(!w || !d || !d.body) return;      if(w.ResizeObserver && !f._ro){ // 正文高度变化（切页、回合推进、结果展开）都会触发        f._ro = new w.ResizeObserver(fit);        f._ro.observe(d.body);      }      if(w.addEventListener && !f._bound){        f._bound = true;        w.addEventListener('orientationchange', fit);        d.addEventListener('transitionend', fit);        d.addEventListener('animationend', fit);        d.addEventListener('click', pulse, true);      }    }catch(e){}  }  f.addEventListener('load', function(){    f._ro = null; f._bound = false;    attach(); setTimeout(attach, 300); setTimeout(attach, 1000);  });  window.addEventListener('resize', fit);  window.addEventListener('orientationchange', fit);  if(f.contentDocument && f.contentDocument.readyState === 'complete') attach();})();</script>]]>
+    </content>
+    <id>https://ouruiqiu.github.io/2026/09/28/%E9%BE%9F%E5%85%94%E8%B5%9B%E8%B7%91%E7%AC%AC%E5%9B%9B%E5%AD%A3/</id>
+    <link href="https://ouruiqiu.github.io/2026/09/28/%E9%BE%9F%E5%85%94%E8%B5%9B%E8%B7%91%E7%AC%AC%E5%9B%9B%E5%AD%A3/"/>
+    <published>2026-09-27T16:00:00.000Z</published>
+    <summary>龟兔赛跑（第四季）· 同时博弈课堂互动系统</summary>
+    <title>龟兔赛跑第四季</title>
+    <updated>2026-10-01T00:50:58.274Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Ou Ruiqiu</name>
+    </author>
+    <category term="亲子" scheme="https://ouruiqiu.github.io/categories/%E4%BA%B2%E5%AD%90/"/>
+    <content>
+      <![CDATA[<h3 id="2026年9月24日-反物质世界"><a href="#2026年9月24日-反物质世界" class="headerlink" title="2026年9月24日 &#x2F; 反物质世界"></a>2026年9月24日 &#x2F; 反物质世界</h3><p>法国作家福楼拜曾言：“世上没有两粒相同的沙子，没有两只相同的苍蝇，没有两双相同的手掌，没有两个相同的鼻子。”然而，在微观世界，这句名言却失效了：所有的电子都一模一样，彼此毫无区别。针对这一奇特的现象，美国物理学家惠勒和费曼在20世纪40年代提出过一个大胆的“单电子假说”：全宇宙的电子，其实是同一个电子在时空中反复穿行所投下的无数影像。</p><p>但这个假说最终没有被主流学界接受。原因在于：按照假说的推论，电子在逆时运动时会变成自己的反物质——正电子；如果单电子假说成立，那么宇宙中正电子与电子的数量就应该大体相当。可事实上，我们在自然界几乎观察不到正电子的踪迹。</p><p>前几天，儿子（9岁）找我讨论单电子假说。我向他指出：单电子假说与现实观察不符，除非电子在逆时运动时“躲”了起来。谁知过了两天，儿子兴冲冲地跑来告诉我，他知道正电子去哪儿了。他说：从高维空间看，我们的世界就像一张纸——我们只住在纸的正面，而纸的背面，是一个反物质世界。当电子逆时运动时，它就翻到了纸的背面，进入反物质世界；等它重新顺时运动，又翻回我们这一面来。</p><p>别说，这个解释还真说得通。也许还真存在一个反物质世界，且与正物质世界的时间方向刚好相反：当我们的正物质世界走到时间的尽头，恰恰是反物质世界的开端；而反物质世界的尽头，则又回到正物质世界的开端。</p>]]>
+    </content>
+    <id>https://ouruiqiu.github.io/2026/09/24/%E5%8F%8D%E7%89%A9%E8%B4%A8%E4%B8%96%E7%95%8C/</id>
+    <link href="https://ouruiqiu.github.io/2026/09/24/%E5%8F%8D%E7%89%A9%E8%B4%A8%E4%B8%96%E7%95%8C/"/>
+    <published>2026-09-23T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h3 id="2026年9月24日-反物质世界"><a href="#2026年9月24日-反物质世界" class="headerlink" title="2026年9月24日 &#x2F; 反物质世界"></a>2026年9月24日 &#x2F; 反物质世界</h3><p>]]>
+    </summary>
+    <title>反物质世界</title>
+    <updated>2026-09-28T07:47:39.243Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Ou Ruiqiu</name>
+    </author>
+    <category term="随笔" scheme="https://ouruiqiu.github.io/categories/%E9%9A%8F%E7%AC%94/"/>
+    <category term="数学" scheme="https://ouruiqiu.github.io/categories/%E9%9A%8F%E7%AC%94/%E6%95%B0%E5%AD%A6/"/>
+    <content>
+      <![CDATA[<h3 id="2026年8月24日-正（余）弦函数的导数"><a href="#2026年8月24日-正（余）弦函数的导数" class="headerlink" title="2026年8月24日 &#x2F; 正（余）弦函数的导数"></a>2026年8月24日 &#x2F; 正（余）弦函数的导数</h3><p>​正弦函数和余弦函数是一对对称的函数。余弦是余角的正弦，而正弦则是余角的余弦：<br>$$\cos x = \sin (\pi/2 - x), \ \sin x = \cos (\pi/2 - x)$$<br>然而，它们常见的导数公式在形式上却是不对称的：<br>$$(\sin x)'=\cos x, \ (\cos x)'= -\sin x$$<br>从大学时起，我就觉得这件事很别扭：既然两个函数是对称的，那么它们的导数也应该是对称的。</p><p>​近日，我给侄子讲三角函数。其中一个重要内容是：正弦函数的图像向左移动 $\pi&#x2F;2$，便得到余弦函数的图像。用函数形式表达出来就是<br>$$\cos x = \sin (x+ \pi/2)$$<br>我忽然想到——而且是很自然地想到——正弦函数和余弦函数的导数确实可以表达成对称的形式：<br>$$\begin{align}(\sin x)'&= \sin (x+ \pi/2) =\cos (-x) =\cos x \\(\cos x)'&= \cos (x+ \pi/2) =\sin (-x) = -\sin x\end{align}$$<br>也就是说，正弦函数和余弦函数求导数，在几何上都表现为图像向左移动 $\pi&#x2F;2$。由此可知，正弦函数和余弦函数的导数在形式上本来是对称的，只是化简之后才显得不对称了。</p><p>​上述思路可以推广到高阶导数：正弦函数和余弦函数求 $n$ 阶导数，都表现为函数图像向左移动 $n$ 个 $\pi&#x2F;2$。比如，求二阶导数时，函数图像就向左移动 $\pi$：<br>$$\begin{align}(\sin x)''&= \sin (x+ \pi) = -\sin x \\(\cos x)''&= \cos (x+ \pi) = -\cos x \end{align}$$<br>正弦函数和余弦函数都是周期为 $2\pi$ 的周期函数。所以，它们的四阶导数是其本身：<br>$$\begin{align}(\sin x)''''&= \sin (x+ 2\pi) = \sin x \\(\cos x)''''&= \cos (x+ 2\pi) = \cos x \end{align}$$</p>]]>
+    </content>
+    <id>https://ouruiqiu.github.io/2026/08/24/%E6%AD%A3(%E4%BD%99)%E5%BC%A6%E5%87%BD%E6%95%B0%E7%9A%84%E5%AF%BC%E6%95%B0/</id>
+    <link href="https://ouruiqiu.github.io/2026/08/24/%E6%AD%A3(%E4%BD%99)%E5%BC%A6%E5%87%BD%E6%95%B0%E7%9A%84%E5%AF%BC%E6%95%B0/"/>
+    <published>2026-08-23T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h3 id="2026年8月24日-正（余）弦函数的导数"><a href="#2026年8月24日-正（余）弦函数的导数" class="headerlink" title="2026年8月24日 &#x2F; 正（余）弦函数的导数"></a>2026年8月24日 &#x2F]]>
+    </summary>
+    <title>正（余）弦函数的导数</title>
+    <updated>2026-10-01T00:33:46.993Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Ou Ruiqiu</name>
+    </author>
+    <category term="教学" scheme="https://ouruiqiu.github.io/categories/%E6%95%99%E5%AD%A6/"/>
+    <category term="博弈论" scheme="https://ouruiqiu.github.io/categories/%E6%95%99%E5%AD%A6/%E5%8D%9A%E5%BC%88%E8%AE%BA/"/>
+    <content>
+      <![CDATA[<!DOCTYPE html><html lang="zh-CN"><head>    <meta charset="UTF-8">    <meta name="viewport" content="width=device-width, initial-scale=1.0">    <title>魔法十五</title>    <style>        .magic-game body {            font-family: Arial, sans-serif;            display: flex;            flex-direction: column;            align-items: center;            background-color: #f0f0f0;            margin: 0;            padding: 10px;        }        .magic-game h1 {            color: #2c3e50;            margin: 10px 0;            font-size: 24px;        }        .magic-game .game-wrapper {            display: flex;            gap: 20px;            align-items: flex-start;            justify-content: center;        }        .magic-game .player-area {            width: 100px;            min-height: 160px;            border: 2px dashed;            padding: 8px;            border-radius: 10px;            display: flex;            flex-direction: column;            align-items: center;            gap: 6px;            font-size: 14px;            font-weight: bold;        }        .magic-game #player1Area {            border-color: #e74c3c;        }        .magic-game #player2Area {            border-color: #3498db;        }        .magic-game .game-container {            display: grid;            grid-template-columns: repeat(3, 80px);            gap: 6px;            margin: 0;        }        .magic-game .card {            background-color: #4CAF50;            color: white;            display: flex;            justify-content: center;            align-items: center;            font-size: 24px;            cursor: pointer;            border-radius: 8px;            transition: all 0.3s;            user-select: none;            width: 80px;            height: 80px;            flex-shrink: 0;            flex-grow: 0;        }        .magic-game .card:hover:not(.disabled) {            background-color: #45a049;        }        .magic-game .card.disabled {            opacity: 0.4;            cursor: not-allowed;        }        .magic-game .status {            font-size: 18px;            margin: 8px 0;            color: #333;            text-align: center;        }        .magic-game button {            padding: 8px 18px;            font-size: 14px;            background-color: #008CBA;            color: white;            border: none;            border-radius: 5px;            cursor: pointer;            margin: 8px;        }        .magic-game button:hover {            background-color: #007a9e;        }        .magic-game .rules {            background-color: #fff;            padding: 12px 16px;            border-radius: 10px;            margin: 10px 0;            width: 340px;            font-size: 14px;        }        .magic-game .rules h3 {            margin: 0 0 8px 0;            font-size: 16px;        }        .magic-game .rules ul {            margin: 0;            padding-left: 20px;        }        .magic-game .rules li {            margin: 4px 0;        }        @keyframes victoryJump {            0% { transform: translateY(0); }            50% { transform: translateY(-20px); }            100% { transform: translateY(0); }        }        .magic-game .victory-message {            font-size: 28px;            font-weight: bold;            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);            animation: victoryJump 0.5s ease infinite;            margin: 10px 0;            text-align: center;        }        .magic-game .player1-color { color: #e74c3c; }        .magic-game .player2-color { color: #3498db; }        @media (max-width: 600px) {            .magic-game h1 { font-size: 20px; }            .magic-game .game-wrapper {                flex-direction: column;                align-items: center;                gap: 10px;            }            .magic-game .player-area {                width: 258px;                min-height: auto;                flex-direction: row;                flex-wrap: wrap;                justify-content: center;                font-size: 13px;                padding: 6px 8px;            }            .magic-game .player-area div:first-child {                width: 100%;                text-align: center;            }            .magic-game .rules {                width: auto;                max-width: 340px;            }            .magic-game .status { font-size: 16px; }            .magic-game .victory-message { font-size: 22px; }        }    </style></head><body><div class="magic-game">    <h1>魔法十五</h1>    <div class="rules">        <h3>游戏规则：</h3>        <ul>            <li>1. 玩家轮流选择数字卡</li>            <li>2. 先收集3张和为15的卡牌者胜</li>            <li>3. 数字卡取完未分胜负则为平局</li>        </ul>    </div>    <div class="status" id="status">当前回合：🔥烈焰巫师</div>    <div id="victoryMessage"></div>    <div class="game-wrapper">        <div class="player-area" id="player1Area"><div>🔥烈焰巫师</div></div>        <div class="game-container" id="gameContainer"></div>        <div class="player-area" id="player2Area"><div>❄️寒冰法师</div></div>    </div>    <button onclick="restartGame()">重新开始</button>    <script>        const players = {            1: {                name: "🔥烈焰巫师",                areaId: "player1Area",                colorClass: "player1-color",                numbers: []            },            2: {                name: "❄️寒冰法师",                areaId: "player2Area",                colorClass: "player2-color",                numbers: []            }        };        let currentPlayer = 1;        let gameEnded = false;        function initGame() {            const container = document.getElementById('gameContainer');            container.innerHTML = '';                        const numbers = Array.from({length:9}, (_,i)=>i+1).sort(() => Math.random()-0.5);                        numbers.forEach(num => {                const card = document.createElement('div');                card.className = 'card';                card.textContent = num;                card.addEventListener('click', () => selectCard(num, card));                container.appendChild(card);            });        }        function selectCard(number, cardElement) {            if (gameEnded || cardElement.classList.contains('disabled')) return;            const currentPlayerObj = players[currentPlayer];                        cardElement.classList.add('disabled');            const targetArea = document.getElementById(currentPlayerObj.areaId);            targetArea.appendChild(cardElement);            currentPlayerObj.numbers.push(number);                        if (checkWin(currentPlayerObj.numbers)) {                showVictory(currentPlayerObj);                return;            }            if (players[1].numbers.length + players[2].numbers.length === 9) {                endGame('✨ 平局！势均力敌！✨');                return;            }            currentPlayer = currentPlayer === 1 ? 2 : 1;            updateStatus();        }        function checkWin(numbers) {            if (numbers.length < 3) return false;                        for (let i = 0; i < numbers.length; i++) {                for (let j = i + 1; j < numbers.length; j++) {                    for (let k = j + 1; k < numbers.length; k++) {                        if (numbers[i] + numbers[j] + numbers[k] === 15) {                            return true;                        }                    }                }            }            return false;        }        function showVictory(winner) {            const victoryElement = document.getElementById('victoryMessage');            victoryElement.innerHTML = `                <div class="victory-message ${winner.colorClass}">                    🎉 ${winner.name} 获得胜利！🎉                </div>            `;            endGame();        }        function endGame(message) {            gameEnded = true;            if (message) {                document.getElementById('victoryMessage').innerHTML =                     `<div class="victory-message">${message}</div>`;            }            document.querySelectorAll('.card').forEach(card => {                card.classList.add('disabled');            });        }        function updateStatus() {            document.getElementById('status').textContent =                 `当前回合：${players[currentPlayer].name}`;        }        function restartGame() {            currentPlayer = 1;            players[1].numbers = [];            players[2].numbers = [];            document.getElementById('player1Area').innerHTML = '<div>🔥烈焰巫师</div>';            document.getElementById('player2Area').innerHTML = '<div>❄️寒冰法师</div>';            document.getElementById('victoryMessage').innerHTML = '';            gameEnded = false;            updateStatus();            initGame();        }        initGame();    </script></div></body></html>]]>
+    </content>
+    <id>https://ouruiqiu.github.io/2026/06/29/%E9%AD%94%E6%B3%95%E5%8D%81%E4%BA%94/</id>
+    <link href="https://ouruiqiu.github.io/2026/06/29/%E9%AD%94%E6%B3%95%E5%8D%81%E4%BA%94/"/>
+    <published>2026-06-28T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=]]>
+    </summary>
+    <title>魔法十五</title>
+    <updated>2026-09-28T06:48:37.401Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Ou Ruiqiu</name>
+    </author>
+    <category term="亲子" scheme="https://ouruiqiu.github.io/categories/%E4%BA%B2%E5%AD%90/"/>
+    <content>
+      <![CDATA[<h3 id="2026年5月6日-分数运算"><a href="#2026年5月6日-分数运算" class="headerlink" title="2026年5月6日 &#x2F; 分数运算"></a>2026年5月6日 &#x2F; 分数运算</h3><p>​2025年10月的一个周末，我陪着女儿从远洋广场走路回家。途中问起她的学习情况，她说自己对分数运算一直不太理解。我猜想，问题应该出在她缺乏对分数及其运算的直观理解。于是，我尽力向她解释：分数运算，实际上是更小尺度上的自然数运算。分数的加减法，她很快就理解了；乘除法，她还是觉得有些困难。我答应她，以后再在纸上慢慢讲解。可几个月过去，纸上的讲解迟迟没有兑现。现在，我把那天谈话的核心意思整理出来。</p><p>​自然数是数数得到的数；分数，则是在更小尺度上数数得到的数。举例来说，将 $1$ 平分成 $5$ 份，取 $1$ 份是 $\cfrac{1}{5}$，取 $2$ 份是 $\cfrac{2}{5}$，取 $3$ 份是 $\cfrac{3}{5}$，……。同理，将 $1$ 平分成 $7$ 份，取 $1$ 份是 $\cfrac{1}{7}$，取 $2$ 份是 $\cfrac{2}{7}$，取 $3$ 份是 $\cfrac{3}{7}$，……。</p><p>​既然分数和自然数都是数数得到的数，那么它们的运算在本质上就没有区别。不同的是，自然数运算以“ $1$ ”作为尺度单位，而分数运算则采用比“ $1$ ”更小的尺度单位。</p><p>​我们先来看分数加法。分母相同的分数加法很简单，比如$\cfrac{2}{7} + \cfrac{3}{7}$。$\cfrac{2}{7}$是 $2$ 个 $\cfrac{1}{7}$，$\cfrac{3}{7}$是 $3$ 个$\cfrac{1}{7}$。所以，$\cfrac{2}{7} + \cfrac{3}{7}$便是 $2$ 个$\cfrac{1}{7}$加 $3$ 个$\cfrac{1}{7}$，结果是 $5$ 个$\cfrac{1}{7}$，即$\cfrac{5}{7}$。这跟 $2$ 个苹果加 $3$ 个苹果等于 $5$ 个苹果一样简单。事实上，只要以$\cfrac{1}{7}$作为尺度单位，$\cfrac{2}{7} + \cfrac{3}{7}$就转化为自然数的计算 $2+3$。</p><p>​分母不同的分数加法，首要任务是通分，我们以$\cfrac{2}{3} + \cfrac{4}{5}$为例来讲解。$\cfrac{2}{3}$的尺度单位是$\cfrac{1}{3}$，$\cfrac{4}{5}$的尺度单位是$\cfrac{1}{5}$。尺度单位不同，计算便无从下手，所以要先找出一个统一的尺度单位——这一步就是<strong>通分</strong>：</p><p>​$\cfrac{2}{3}$包含 $2$ 个$\cfrac{1}{3}$，$\cfrac{1}{3}$又可以分成 $5$ 个$\cfrac{1}{15}$，所以，$\cfrac{2}{3}$包含 $10$ 个$\cfrac{1}{15}$；</p><p>​$\cfrac{4}{5}$包含 $4$ 个$\cfrac{1}{5}$，$\cfrac{1}{5}$又可以分成 $3$ 个$\cfrac{1}{15}$，所以，$\cfrac{4}{5}$包含 $12$ 个$\cfrac{1}{15}$。</p><p>于是，$\cfrac{2}{3} + \cfrac{4}{5}$就是 $10$ 个$\cfrac{1}{15}$加 $12$ 个$\cfrac{1}{15}$，等于 $22$ 个$\cfrac{1}{15}$，即$\cfrac{22}{15}$。</p><p>​总结来说，分数加法的法则如下：<strong>（1）若分母相同，则分母不变，分子相加；（2）若分母不同，则先通分再相加。</strong></p><p>​分数的减法与加法类同：<strong>（1）若分母相同，则分母不变，分子相减；（2）若分母不同，则先通分再相减。</strong></p><p>​分数的乘法，关键在于理解分子为 $1$ 的情形，我们以$\cfrac{1}{3} \times \cfrac{1}{4}$为例来讲解。我们知道，边长为 $1$ 的正方形，面积为 $1$。现在把正方形的一边平分成 $3$ 份，每份是$\cfrac{1}{3}$；另一边平分成 $4$ 份，每份是$\cfrac{1}{4}$。这样，正方形就被平分成 $12$ 个小格，每个小格的长是$\cfrac{1}{3}$，宽是$\cfrac{1}{4}$，面积是$\cfrac{1}{12}$（见下图）。因此，按面积的计算公式，$\cfrac{1}{3} \times \cfrac{1}{4} &#x3D; \cfrac{1}{12}$。由此可得分子为 $1$ 的分数乘法规则：<strong>分子保持为 $1$，分母相乘</strong>。</p><img src="/images/分数乘法.png" style="zoom: 75%;" /><p>​现在讨论一般情形的分数乘法，比如$\cfrac{2}{3} \times \cfrac{3}{4}$。$\cfrac{2}{3}$是 $2$ 个$\cfrac{1}{3}$，$\cfrac{3}{4}$是 $3$ 个$\cfrac{1}{4}$。所以，从面积的角度，$\cfrac{2}{3} \times \cfrac{3}{4}$是边长分别为 $2$ 个$\cfrac{1}{3}$和 $3$ 个$\cfrac{1}{4}$的长方形，该长方形包含$(2 \times 3)$个$(\cfrac{1}{3} \times \cfrac{1}{4})$的小格子。因此，$\cfrac{2}{3} \times \cfrac{3}{4}$的计算结果是 $6$ 个$\cfrac{1}{12}$，即$\cfrac{6}{12}$。由此可得分数乘法的通用法则：<strong>分子相乘，分母相乘</strong>。</p><p>​最后来看分数除法，比如$\cfrac{4}{5} \div \cfrac{2}{3}$。按照加法运算的思路，我们先对两个分数做通分：</p><p>​$\cfrac{4}{5}$包含 $4$ 个$\cfrac{1}{5}$，$\cfrac{1}{5}$又可以分成 $3$ 个$\cfrac{1}{15}$，所以，$\cfrac{4}{5}$包含 $12$ 个$\cfrac{1}{15}$；</p><p>​$\cfrac{2}{3}$包含 $2$ 个$\cfrac{1}{3}$，$\cfrac{1}{3}$又可以分成 $5$ 个$\cfrac{1}{15}$，所以，$\cfrac{2}{3}$包含 $10$ 个$\cfrac{1}{15}$。</p><p>于是，$\cfrac{4}{5} \div \cfrac{2}{3}$的含义就是：“$12$ 个$\cfrac{1}{15}$”按照“$10$ 个$\cfrac{1}{15}$”一份，能分成几份。这相当于问：“$12$ 个苹果”按照“$10$ 个苹果”一份，能分成几份？这样一来，分数除法就转化为整数除法：$12 \div 10 &#x3D; \cfrac{12}{10}$。由此可得分数除法的通用法则：<strong>通分后，分子相除</strong>。</p><p>​上述法则虽然直观，但操作起来略显繁琐。下面介绍一种更简便的方法：引入倒数，把分数除法转化为分数乘法。所谓倒数，就是把一个分数的分子与分母交换位置，比如$\cfrac{2}{3}$的倒数是$\cfrac{3}{2}$。根据刚刚得到的分数乘法法则，易知任何分数与其倒数的乘积总等于 $1$，比如$\cfrac{2}{3} \times \cfrac{3}{2} &#x3D; \cfrac{2 \times3}{3 \times 2}&#x3D; 1$。现在，我们利用倒数对$\cfrac{4}{5}$做如下改造：<br>$$\frac{4}{5} = \frac{4}{5} \times 1 = \frac{4}{5} \times \left(\frac{3}{2} \times \frac{2}{3}\right) = \left(\frac{4}{5} \times \frac{3}{2}\right) \times \frac{2}{3}$$<br>由上式可知，$\cfrac{4}{5}$可以理解为$(\cfrac{4}{5} \times \cfrac{3}{2})$个$\cfrac{2}{3}$。于是，$\cfrac{4}{5} \div \cfrac{2}{3}$的含义就是：$(\cfrac{4}{5} \times \cfrac{3}{2})$个$\cfrac{2}{3}$按照$\cfrac{2}{3}$一份，能分成几份。答案显然就是$(\cfrac{4}{5} \times \cfrac{3}{2})$份。由此可得分数除法的另一通用法则：<strong>两个分数相除，等于被除数乘以除数的倒数</strong>。</p>]]>
+    </content>
+    <id>https://ouruiqiu.github.io/2026/05/06/%E5%88%86%E6%95%B0%E8%BF%90%E7%AE%97/</id>
+    <link href="https://ouruiqiu.github.io/2026/05/06/%E5%88%86%E6%95%B0%E8%BF%90%E7%AE%97/"/>
+    <published>2026-05-05T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h3 id="2026年5月6日-分数运算"><a href="#2026年5月6日-分数运算" class="headerlink" title="2026年5月6日 &#x2F; 分数运算"></a>2026年5月6日 &#x2F; 分数运算</h3><p>​		2025年]]>
+    </summary>
+    <title>分数运算</title>
+    <updated>2026-09-28T06:59:17.806Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Ou Ruiqiu</name>
+    </author>
+    <category term="亲子" scheme="https://ouruiqiu.github.io/categories/%E4%BA%B2%E5%AD%90/"/>
+    <content>
+      <![CDATA[<h3 id="2026年4月27日-无穷大比大小"><a href="#2026年4月27日-无穷大比大小" class="headerlink" title="2026年4月27日 &#x2F; 无穷大比大小"></a>2026年4月27日 &#x2F; 无穷大比大小</h3><p>​儿子上二年级了。他有一股刨根问底的劲头。</p><p>​昨天，他遇到一个困惑，来自他在故事里听到的一个说法：无穷大加1还是无穷大，所以和无穷大一样大。他不认可这个说法：无穷大加1明明更大了，为何还和无穷大一样大？他进一步想：难道无穷大和无穷大就不能比大小吗？于是，他带着这个困惑来找我讨论。下面把我们的对话大致记录下来。</p><p>​<strong>儿子：</strong>爸爸，无穷大加1为什么和无穷大一样大？</p><p>​<strong>我：</strong>因为无穷大加1还是无穷大啊。</p><p>​<strong>儿子：</strong>可是，无穷大加1不是更大吗？难道无穷大和无穷大不能够比大小吗？</p><p>​<strong>我：</strong>无穷大和无穷大可以比较大小，但要看怎么比。有一种比法，无穷大加1之后确实和无穷大一样大。比如说，你们班有2个小组——甲组和乙组，比哪个小组的人多。其中一个办法是：甲组和乙组各出一人，配成一对；接着，甲组和乙组再各出一人，又配成一对。这样一直配对下去，配到最后，哪个组有人剩下来没配对，就是哪个组的人数多；如果两个组的人最后都全部配成了对、没有人剩，那么两个组的人一样多。这种比法你能理解吗？</p><p>​<strong>儿子：</strong>我能理解。</p><p>​<strong>我：</strong>自然数是数数得到的数，你知道吧？数数是数不完的，所以自然数的数量是个无穷大。</p><p>​<strong>儿子：</strong>我知道。那个故事就是这么说的。</p><p>​<strong>我：</strong>自然数是从0开始数，一直数下去；如果从1开始数，一直数下去，那就是正整数了。正整数也数不完，所以正整数的数量也是个无穷大。正整数添加一个0就成了自然数，所以自然数的数量就是无穷大加1。这样能明白吗？</p><p>​<strong>儿子：</strong>能明白。</p><p>​<strong>我：</strong>好，现在我们用配对的方法来比比自然数和正整数的数量。自然数的0配正整数的1，接着再1配2、2配3……一直这样配对下去，所有的自然数都能跟正整数一一配上对。所以，从配对这个角度看，自然数和正整数的数量是一样多的。</p><p>​<strong>儿子：</strong>可是正整数有的数，自然数都有；自然数有的数，正整数不一定有呀。所以，我觉得自然数比正整数多。</p><p>​<strong>我：</strong>你说得很对。你这种比法是看谁包含谁。自然数包含正整数，但正整数不能包含自然数，因为自然数有个0不属于正整数。从这个角度比，自然数就比正整数多。我们刚才的比法是看能不能一一配对，从配对的角度，自然数和正整数一样多。其实，这两种答案都对，只不过比的方法不一样，比出来的结果就不一样。你能接受这两种答案都是对的吗？</p><p>​<strong>儿子（想了一会儿）：</strong>嗯，我能接受。</p><p>​<strong>我：</strong>你再想想，身高相同的胖子和瘦子，要比较谁更“大”：如果比体重，胖子比瘦子“大”；如果比身高，他们就一样“大”了。所以，比的角度不同，比的结果就不同。</p><p>​<strong>儿子：</strong>对对对，胖子的每一厘米身高都能和瘦子配对。</p><p>​<strong>我：</strong>没错。我再跟你说一个比较无穷大的例子。现在有一块木板，我们来把它切成只有长度和宽度、但没有厚度的薄片，能切出多少个薄片？</p><p>​<strong>儿子：</strong>无穷多个。</p><p>​<strong>我：</strong>没错。我们再把一个薄片切成只有长度、没有宽度的线条，能切出多少个线条？</p><p>​<strong>儿子：</strong>无穷多个。</p><p>​<strong>我：</strong>没错。一块木板能切出无穷多个薄片，所以一块木板可以看成一个无穷大；一个薄片又能切出无穷多个线条，所以一个薄片也可以看成一个无穷大。那么，木板这个无穷大和薄片这个无穷大，哪个更大？</p><p>​<strong>儿子：</strong>木板的无穷大更大。</p><p>​<strong>我：</strong>没错，就是这样。</p>]]>
+    </content>
+    <id>https://ouruiqiu.github.io/2026/04/27/%E6%97%A0%E7%A9%B7%E5%A4%A7%E6%AF%94%E5%A4%A7%E5%B0%8F/</id>
+    <link href="https://ouruiqiu.github.io/2026/04/27/%E6%97%A0%E7%A9%B7%E5%A4%A7%E6%AF%94%E5%A4%A7%E5%B0%8F/"/>
+    <published>2026-04-26T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h3 id="2026年4月27日-无穷大比大小"><a href="#2026年4月27日-无穷大比大小" class="headerlink" title="2026年4月27日 &#x2F; 无穷大比大小"></a>2026年4月27日 &#x2F; 无穷大比大小</h3]]>
+    </summary>
+    <title>无穷大比大小</title>
+    <updated>2026-09-28T07:47:39.238Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Ou Ruiqiu</name>
+    </author>
+    <category term="笔记" scheme="https://ouruiqiu.github.io/categories/%E7%AC%94%E8%AE%B0/"/>
+    <category term="文学" scheme="https://ouruiqiu.github.io/categories/%E7%AC%94%E8%AE%B0/%E6%96%87%E5%AD%A6/"/>
+    <content>
+      <![CDATA[<h3 id="2024年11月2日-陆游《钗头凤》"><a href="#2024年11月2日-陆游《钗头凤》" class="headerlink" title="2024年11月2日 &#x2F; 陆游《钗头凤》"></a>2024年11月2日 &#x2F; 陆游《钗头凤》</h3><p>​       在叶嘉莹的《古诗词课》里读到陆游的一首词《钗头凤》，甚是感动。（见第三十二课·陆游）</p><p>​       这首词的背后是一个爱情悲剧：陆游初娶表妹唐氏，两人感情很好，但陆游的母亲不喜欢唐氏，逼迫二人离了婚。此后，陆游另娶，唐氏再嫁。几年以后，他们在会稽（今绍兴）的沈园偶遇，唐氏派人送来美酒和果馔。陆游十分伤感，于是写下了这首词。</p><p><strong>钗头凤（陆游）</strong></p><p><em>红酥手，黄縢酒，满城春色宫墙柳。东风恶，欢情薄。一怀愁绪，几年离索。错、错、错。</em><br><em>春如旧，人空瘦，泪痕红浥鲛绡透。桃花落，闲池阁。山盟虽在，锦书难托。莫、莫、莫！</em></p><p>​       作为回应，唐氏也和了一首《钗头凤》。</p><p><strong>钗头凤（唐氏）</strong></p><p><em>世情薄，人情恶，雨送黄昏花易落。晓风干，泪痕残，欲笺心事，独语斜阑。难，难，难！</em><br><em>人成各，今非昨，病魂常似秋千索。角声寒，夜阑珊，怕人寻问，咽泪装欢。瞒，瞒，瞒！</em></p><p>​       不久之后，唐氏便抑郁而终，而陆游则终身怀念这段感情——直到七十多岁，他还写诗说“此身行作稽山土，犹吊遗踪一泫然”。</p><p>​       据说，陆游的母亲不喜欢唐氏，是觉得儿子被她带偏了，无心向学。殊不知，唐氏亦是学霸，能与陆游如切如磋、如琢如磨。</p>]]>
+    </content>
+    <id>https://ouruiqiu.github.io/2024/11/02/%E9%99%86%E6%B8%B8%E3%80%8A%E9%92%97%E5%A4%B4%E5%87%A4%E3%80%8B/</id>
+    <link href="https://ouruiqiu.github.io/2024/11/02/%E9%99%86%E6%B8%B8%E3%80%8A%E9%92%97%E5%A4%B4%E5%87%A4%E3%80%8B/"/>
+    <published>2024-11-01T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h3 id="2024年11月2日-陆游《钗头凤》"><a href="#2024年11月2日-陆游《钗头凤》" class="headerlink" title="2024年11月2日 &#x2F; 陆游《钗头凤》"></a>2024年11月2日 &#x2F; 陆游《钗头凤》]]>
+    </summary>
+    <title>陆游《钗头凤》</title>
+    <updated>2026-10-01T00:12:05.327Z</updated>
+  </entry>
+</feed>
