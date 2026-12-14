@@ -99,6 +99,15 @@ ignore:
 ## Themes: https://hexo.io/themes/
 theme: landscape
 
+# Feed
+## Docs: https://github.com/hexojs/hexo-generator-feed
+## 主题页头的 RSS 图标指向 /atom.xml，未配置时该链接为 404
+feed:
+  type: atom
+  path: atom.xml
+  limit: 20
+  content: true
+
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:
