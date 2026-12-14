@@ -1,0 +1,11 @@
+<header id="header">
+  <div id="header-inner">
+    <a href="<%- url_for() %>" id="logo"><%= config.title %></a>
+    <nav id="main-nav">
+      <a id="main-nav-toggle" class="nav-icon"><span class="fa fa-bars"></span></a>
+      <% for (var i in theme.menu){ %>
+        <a class="main-nav-link" href="<%- url_for(theme.menu[i]) %>"><%= i %></a>
+      <% } %>
+    </nav>
+  </div>
+</header>

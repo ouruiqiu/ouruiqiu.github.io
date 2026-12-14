@@ -1,0 +1,53 @@
+#header
+  height: 80px
+  background: #fff
+  border-bottom: 1px solid color-border
+  position: relative
+
+#header-inner
+  height: 100%
+  display: flex
+  align-items: center
+  justify-content: space-between
+  max-width: (column-width + gutter-width) * columns + gutter-width
+  margin: 0 auto
+  padding: 0 gutter-width
+
+#logo
+  color: #222
+  font-size: 22px
+  font-weight: 600
+  line-height: 1
+  letter-spacing: 1px
+  text-decoration: none
+
+#main-nav
+  display: flex
+  align-items: center
+
+.nav-icon
+  display: none
+  color: #444
+  font-size: font-size
+  width: font-size
+  height: font-size
+  padding: 8px 12px
+  position: relative
+  cursor: pointer
+  @media mq-mobile
+    display: block
+
+.main-nav-link
+  display: block
+  color: #444
+  opacity: 0.75
+  text-decoration: none
+  padding: 8px 12px
+  font-size: 15px
+  letter-spacing: 1px
+  transition: opacity 0.2s, color 0.2s
+  &:hover
+    opacity: 1
+    color: color-link
+  @media mq-mobile
+    display: none

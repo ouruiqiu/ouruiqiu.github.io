@@ -1,0 +1,17 @@
+<% ['教学', '研究', '随笔', '笔记', '亲子'].forEach(function(name){
+     var cat = site.categories.findOne({ name: name, parent: { $exists: false } });
+     if (!cat || !cat.length) return; %>
+  <section class="home-section">
+    <h2 class="home-section-title">
+      <a href="<%- url_for(cat.path) %>"><%= name %></a>
+    </h2>
+    <ul class="home-post-list">
+      <% cat.posts.sort('-date').limit(3).each(function(post){ %>
+        <li class="home-post-item">
+          <a class="home-post-link" href="<%- url_for(post.path) %>"><%= post.title %></a>
+          <time class="home-post-date"><%- date(post.date, 'YYYY-MM-DD') %></time>
+        </li>
+      <% }); %>
+    </ul>
+  </section>
+<% }); %>
